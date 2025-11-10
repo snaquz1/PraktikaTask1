@@ -1,0 +1,15 @@
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\bin\Debug\Praktika Artemyu i Leonid.exe.config
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\bin\Debug\Praktika Artemyu i Leonid.exe
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\bin\Debug\Praktika Artemyu i Leonid.pdb
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.csproj.AssemblyReference.cache
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\MainWindow.g.cs
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\App.g.cs
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid_MarkupCompile.cache
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid_MarkupCompile.lref
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\MainWindow.baml
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.g.resources
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika_Artemyu_i_Leonid.Properties.Resources.resources
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.csproj.GenerateResource.cache
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.exe
+C:\Users\student\Documents\ИСП\Praktika Artemyu i Leonid\Praktika Artemyu i Leonid\obj\Debug\Praktika Artemyu i Leonid.pdb
